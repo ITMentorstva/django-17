@@ -1,5 +1,6 @@
 ### GET request to example server
 GET http://127.0.0.1:8000/api/items/?price=50
+Authorization: Bearer {{ access }}
 
 ###
 GET http://127.0.0.1:8000/api/items/3
